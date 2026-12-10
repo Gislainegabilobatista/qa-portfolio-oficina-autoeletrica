@@ -11,7 +11,7 @@ Projeto prático desenvolvido para aplicar os fundamentos de **Garantia e Contro
 **Para** agilizar o atendimento inicial no balcão sem perder a conformidade na emissão da Nota Fiscal.
 
 ### Tela do Sistema (Protótipo Validado)
-![Tela de Cadastro](tela-cadastro-cliente.png)
+![Tela de Cadastro](Layout_cadastro_cliente_oficina_autoeletrica.png)
 
 ---
 
