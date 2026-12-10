@@ -38,4 +38,4 @@ Projeto prático desenvolvido para aplicar os fundamentos de **Garantia e Contro
 ## 🛠️ Ferramentas e Conceitos Aplicados
 * **Gestão e Rastreabilidade:** Atlassian Jira (Criação de História de Usuário e vinculação de testes).
 * **Fundamentos:** Ciclo de Vida de Teste de Software (ISTQB CTFL - Seção 1.4), Análise de Requisitos e Validação de Regras de Negócio.
-* **Prototipação:** HTML5 e CSS3 para simulação da interface de usuário.
+* **Prototipação de Layout:** Adaptação e revisão de código HTML5 e CSS3 para simulação da interface de usuário e validação visual de campos obrigatórios.
